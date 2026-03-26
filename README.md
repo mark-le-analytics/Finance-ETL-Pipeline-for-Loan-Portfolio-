@@ -19,7 +19,6 @@ financial metrics, and producing a formatted Excel report ready for the finance 
 bizcap_project/
     generate_data.py      Generates realistic fake loans and transactions with intentional data quality issues
     etl.py                Cleans, transforms, validates and exports the data
-    format_report.py      Applies professional formatting to the Excel output
     loan_report.xlsx      Final output report (generated, not committed to repo)
     validation_report.txt Data quality log produced each run (generated, not committed to repo)
     requirements.txt      Python dependencies
@@ -68,15 +67,6 @@ Produces `loan_report.xlsx` with three sheets:
 - **Portfolio Overview** — headline numbers across the full portfolio
 - **Validation Issues** — rows flagged during the validation step
 
-### Step 6 - Format
-`format_report.py` applies Excel formatting:
-- Dark navy header row with white bold text
-- Red highlighted rows for loans in arrears
-- Currency formatting on dollar columns
-- Percentage formatting on rate columns
-- Auto-fitted column widths
-- Frozen header row
-
 ---
 
 ## Sample Output
@@ -113,11 +103,6 @@ python generate_data.py
 ### 3. Run the ETL pipeline
 ```bash
 python etl.py
-```
-
-### 4. Apply Excel formatting
-```bash
-python format_report.py
 ```
 
 ---
