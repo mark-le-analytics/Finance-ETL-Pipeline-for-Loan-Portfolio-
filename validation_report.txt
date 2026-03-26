@@ -1,0 +1,13 @@
+Invalid loan dates: 112
+Invalid transaction dates: 800
+Duplicate transactions removed: 1454
+Missing borrower names filled: 300
+Invalid loan amounts removed: 65
+Loans overpaid: 132
+Missing interest rates: 89
+Loans with no repayments: 534
+Unrealistic repayment rates (>150%): 0
+Negative balances: 0
+Total lent: 243022655.61
+Total repaid: 109510447.01
+Total outstanding: 133965109.9
